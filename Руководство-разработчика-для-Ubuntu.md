@@ -1,5 +1,5 @@
-### Руководство разработчика для Ubuntu
-
+## Руководство разработчика для Ubuntu
+### _Желательно все команды выполнять по отдельности._
 ### Для начала нужно установить поддержку языка ruby
 ### Установка Ruby
 
@@ -8,18 +8,28 @@
 Перейдем в домашнюю директорию и наберем следущие команды в терминале:
 
 `cd  `
+
 `git clone git://github.com/sstephenson/rbenv.git .rbenv`
+
 `echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc`
+
 `echo 'eval "$(rbenv init -)"' >> ~/.bashrc`
+
 `exec $SHELL`
+
 
 Следующие команды установят ruby-build:
 
 `git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build`
+
 `echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc`
+
 `exec $SHELL`
 
+               
+
 `git clone https://github.com/sstephenson/rbenv-gem-rehash.git ~/.rbenv/plugins/rbenv-gem-rehash`
+
 
 Установим версию руби 2.1.5:
 
@@ -36,6 +46,7 @@
 Далее укажем руби не устанавливать документации на гемы. Этого можно не делать, но сэкономит много времени:
 
 `echo "gem: --no-ri --no-rdoc" > ~/.gemrc`
+
 Установим гем bundler:
 
 `gem install bundler`
@@ -44,12 +55,17 @@
 Замените YOUR NAME и YOUR@EMAIL.COM вашими данными:
 
 `git config --global color.ui true`
+
 `git config --global user.name "YOUR NAME"`
+
 `git config --global user.email "YOUR@EMAIL.com"`
+
 
 Далее сгенерируем ssh ключ. Наберем следующую команду и два раза нажмем enter:
 
+
 `ssh-keygen -t rsa -C "YOUR@EMAIL.com"`
+
 
 Далее скопируем результат следующей команды и вставим сюда:
 
