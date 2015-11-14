@@ -139,7 +139,11 @@ Hi shamkeev! You've successfully authenticated, but GitHub does not provide shel
 Теперь наберем следующую команду, чтобы убедиться что мы установили все верно:
 
 `rails -v`
-`# Rails 4.2.4`
+
+Если вы на выходе выводится вот такая строка: Rails 4.2.4, то вы успешно установили среду для разработки на Ruby On Rails!
+
+
+
 
 
 
