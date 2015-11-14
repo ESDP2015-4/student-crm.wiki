@@ -3,6 +3,31 @@
 ### Для начала нужно установить поддержку языка ruby
 ### Установка Ruby
 
+Руководство разработчика
+Установка окружения на Ubuntu Linux c помощью RVM
+Установка  RubyVersionManager
+
+В консоли по очереди наберем следующие команды
+
+sudo apt-get install curl
+sudo apt-get update
+sudo apt-get install libgdbm-dev libncurses5-dev automake libtool bison libffi-dev
+curl -L https://get.rvm.io | bash -s stable
+source ~/.rvm/scripts/rvm
+
+Установка самого языка Ruby
+
+Нужная нам версия это 2.1.5
+rvm install 2.1.5
+
+Укажем что наша версия должна быть по умолчанию
+rvm use 2.1.5 --default
+
+Проверим нашу версию
+ruby -v
+
+------------------------------------------------------------------------------------------------------
+
 ### Установка с помощью rbenv простой двухшаговый процесс: Сначала мы устанавливаем сам rbenv, а затем ruby-build:
 
 Перейдем в домашнюю директорию и наберем следущие команды в терминале:
