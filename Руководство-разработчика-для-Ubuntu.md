@@ -1,30 +1,38 @@
-## Руководство разработчика для Ubuntu
-### _Желательно все команды выполнять по отдельности._
-### Для начала нужно установить поддержку языка ruby
+### Руководство разработчика для Ubuntu
+ _Желательно все команды выполнять по отдельности._
+ Для начала нужно установить поддержку языка ruby
 ### Установка Ruby
 
-Руководство разработчика
-Установка окружения на Ubuntu Linux c помощью RVM
-Установка  RubyVersionManager
+Поддержку на убунту можно установить несколькими способами, два из которых используя RVM и rbenv.
+### Установка окружения на Ubuntu Linux c помощью RVM
 
 В консоли по очереди наберем следующие команды
 
-sudo apt-get install curl
-sudo apt-get update
-sudo apt-get install libgdbm-dev libncurses5-dev automake libtool bison libffi-dev
-curl -L https://get.rvm.io | bash -s stable
-source ~/.rvm/scripts/rvm
+`sudo apt-get install curl`
+
+`sudo apt-get update`
+
+`sudo apt-get install libgdbm-dev libncurses5-dev automake libtool bison libffi-dev`
+
+`curl -L https://get.rvm.io | bash -s stable`
+
+`source ~/.rvm/scripts/rvm`
+
 
 Установка самого языка Ruby
 
 Нужная нам версия это 2.1.5
-rvm install 2.1.5
+
+`rvm install 2.1.5`
+
 
 Укажем что наша версия должна быть по умолчанию
-rvm use 2.1.5 --default
+
+`rvm use 2.1.5 --default`
 
 Проверим нашу версию
-ruby -v
+
+`ruby -v`
 
 ------------------------------------------------------------------------------------------------------
 
@@ -68,6 +76,7 @@ ruby -v
 
 `ruby -v`
 
+-----------------------------------------------------------------------------------------------------
 Далее укажем руби не устанавливать документации на гемы. Этого можно не делать, но сэкономит много времени:
 
 `echo "gem: --no-ri --no-rdoc" > ~/.gemrc`
