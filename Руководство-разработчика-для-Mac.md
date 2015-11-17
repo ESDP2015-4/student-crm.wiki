@@ -65,10 +65,10 @@ rails -v
 Скачайте и установите RubyMine по ссылке https://www.jetbrains.com/ruby/download/
 
 Проект разработки системы student-crm находится на Github, по ссылке https://github.com/ESDP2015-4/student-crm
+Наберите в командной строке, предварительно перейдя в место, где планируете хранить проект локально:
 
-Если у Вас нет аккаунта на github, Вам необходимо его завести.
+git clone git@github.com:ESDP2015-4/student-crm.git
 
-Далее необходимо зайти на страницу проекта на github и склонировать проект на локальный компьютер для дальнейшей разработки.
 
 Откройте проект в RubyMine. 
 Запустите команду:
@@ -76,4 +76,3 @@ $ rake db:migrate
 
 Planned time: 1hr 
 Spent time: 3hr
-
